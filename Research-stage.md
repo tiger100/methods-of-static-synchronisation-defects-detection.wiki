@@ -8,7 +8,7 @@ Current targets is investigation of synchronisation programming patterns(in term
 Summary:
 - [x] *happened-before* races detection
 - [x] *lock-based* races detection
-- [ ] synchronisation programming patterns
+- [ ] patterns of multitheading programming
 - [ ] test programs
 - [ ] test analyser(s) and investigate results
 
