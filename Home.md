@@ -1,6 +1,6 @@
 Welcome to the methods-of-static-synchronisation-defects-detection wiki!
 
-As you can find out from the title, this project is about **_Methods of static synchronisation defects detection_**.
+As you can find out from the title, this project is about **_Synchronisation defects detection by static analyzing methods_**.
 To understand the basics of the project use next links:
 
 Goals | Research | Understanding of results | Documentation
